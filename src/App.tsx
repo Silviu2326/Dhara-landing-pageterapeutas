@@ -26,7 +26,7 @@ import {
   Mail,
   MapPin
 } from 'lucide-react';
-import logoImage from './WhatsApp Image 2025-08-04 at 00.19.28.jpeg';
+import logoImage from './WhatsApp_Image_2025-08-15_at_13.59.22__1_-removebg-preview.png';
 
 function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
